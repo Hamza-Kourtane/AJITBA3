@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+:root {
+  /* Minimal Luxury Gallery Palette */
+
+  /* Main Background: Very light matte warm grey */
+  --background: #EAEAEA;
+
+  /* Foreground: Deep Charcoal */
+  --foreground: #1A1A1A;
+
+  /* Section Variation: Slightly darker soft grey */
+  --accent-surface: #DCDCDC;
+
+  /* Cards: Pure White */
+  --card: #FFFFFF;
+  --card-foreground: #1A1A1A;
+
+  /* Borders: Thin Light Grey */
+  --border: #E0E0E0;
+
+  /* Primary/Accent: Muted Performance Red */
+  --primary: #B11226;
+  --primary-foreground: #FFFFFF;
+
+  /* Secondary Text: Medium Grey */
+  --muted-foreground: #666666;
+
+  --ring: #B11226;
+
+  /* Font Stacks */
+  --font-sans: "Inter", "Helvetica Neue", "Arial", sans-serif;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-border: var(--border);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-ring: var(--ring);
+  --color-accent-surface: var(--accent-surface);
+
+  --font-sans: var(--font-sans);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Minimal Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CCCCCC;
+  border-radius: 3px;
+  transition: background 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary);
+}
