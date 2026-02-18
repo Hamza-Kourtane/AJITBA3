@@ -89,8 +89,8 @@ const Header = () => {
             <div className="container mx-auto flex items-center justify-between px-6 md:px-12">
                 {/* Logo */}
                 <Link href="/" className="relative z-50">
-                    <span className={`text-xl font-black tracking-[0.2em] uppercase transition-colors duration-300 ${textColorClass}`}>
-                        Poster<span className="text-red-700">.</span>
+                    <span className={`text-xl font-black tracking-[0.2em] uppercase transition-colors duration-300 border-[3px] border-black p-2 ${textColorClass}`}>
+                        AJITBA3
                     </span>
                 </Link>
 
@@ -141,7 +141,7 @@ const Header = () => {
                                             {searchResults.map((product) => (
                                                 <Link
                                                     key={product._id}
-                                                    href={`/shop/${product.slug}`}
+                                                    href={`/product/${product.slug}`}
                                                     className="flex items-center gap-4 p-3 hover:bg-gray-50 transition-colors border-b border-gray-50 last:border-0"
                                                     onClick={() => setShowResults(false)}
                                                 >
